@@ -1,7 +1,7 @@
 # Welcome to the 44643Sec04Team03Spring2024FinalProject wiki!
 
-<p>We would like to develop the Recipe book app which will be useful for the Executive chef, Sous chef, chef de cuisine, line cooks, prep cooks and pastry chef in the kitchen management section. </p>
-<p>The features included were managing and categorizing the recipe’s, sending the notifications with estimation time to prepare, reviews of the recipes by the customers, Adding the own recipe into the app and which will be notified to the Executive chef, videos of the recipe’s, adding the certain number of calories and nutrients from the customer in the app to the recipe. </p>
+<p>We would like to develop the **Care Connect** app which will be useful for the doctor's and their respective patients. </p>
+<p>It is a health care management platform enables to connect doctor and a patient virtually. Also useful to monitor and know the health condition of the patient. We will be used different frameworks like care kit, calendar kit and health kit for the development of the project. </p>
 
 ### Roles and responsibilities of each member:
 
