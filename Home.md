@@ -1,6 +1,6 @@
 # Welcome to the 44643Sec04Team03Spring2024FinalProject wiki!
 
-<p>We would like to develop the **Care Connect** app which will be useful for the doctor's and their respective patients. </p>
+<p>We would like to develop the <b>Care Connect</b>app which will be useful for the doctor's and their respective patients. </p>
 <p>It is a health care management platform enables to connect doctor and a patient virtually. Also useful to monitor and know the health condition of the patient. We will be used different frameworks like care kit, calendar kit and health kit for the development of the project. </p>
 
 ### Roles and responsibilities of each member:
