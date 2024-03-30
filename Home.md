@@ -30,3 +30,7 @@ As a team, we created a signup page in which we included a user to create/Regist
 **screen - 03**
 
 As a team, we created a doctor name in which the we have identify the name of the doctor and also the patients it is how many patients is to be there and completed the treatment. we have to complete some UI is in progress.
+
+**screen - 04**
+
+As a team, we created the text filed in patient name,medical records,symptoms and calender has been included.Also we have to include the some more text field on screen 04.
