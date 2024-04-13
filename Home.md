@@ -36,3 +36,4 @@ As a team, we created a doctor name in which the we have identify the name of th
 As a team, we created the text filed in patient name,medical records,symptoms and calender has been included.Also we have to include the some more text field on screen 04.
 
 **sprint - 06**
+As a team, we did completed our UI design and added the Frameworks needed for our project i.e., CalenderKit, CareKit. will be completing the functionalities soon .
